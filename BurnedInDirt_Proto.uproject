@@ -4,11 +4,8 @@
 	"Category": "",
 	"Description": "",
 	"TargetPlatforms": [
-		"Android",
 		"AllDesktop",
 		"LinuxNoEditor",
-		"LinuxAArch64NoEditor",
-		"Lumin",
 		"WindowsNoEditor"
 	]
 }
